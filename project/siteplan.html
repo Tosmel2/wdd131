@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Website Planning Document for Adnegs Tech Hub - WDD 131 Project">
+    <meta name="author" content="Tosin Adewale">
+    <title>Site Plan | Adnegs Tech Hub</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles/siteplan.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <!-- Inline SVG Logo -->
+            <div class="logo-box" aria-hidden="true">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="40" height="40" rx="8" fill="#0EA5E9"/>
+                    <path d="M12 28L20 12L28 28H23.5L20 20.5L16.5 28H12Z" fill="#0F172A"/>
+                    <circle cx="20" cy="26" r="2" fill="#F8FAFC"/>
+                </svg>
+            </div>
+            <div>
+                <h1>Adnegs Tech Hub</h1>
+                <p class="subtitle">WDD 131 Website Planning Document</p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="plan-card">
+            <h2>1. Site Name</h2>
+            <p><strong>Site Name:</strong> Adnegs Tech Hub</p>
+            <p><strong>Optional Domain Availability:</strong> <code>adnegstechub.com</code> / <code>adnegstechub.org</code></p>
+            <p><strong>Reason for Selection:</strong> The name combines the brand identity ("Adnegs") with "Tech Hub" to clearly communicate a centralized destination for technology education, digital skills training, software development resources, and community collaboration.</p>
+        </section>
+
+        <section class="plan-card">
+            <h2>2. Site Purpose</h2>
+            <p>Adnegs Tech Hub serves as a digital resource center and community portal for aspiring developers, tech enthusiasts, and local businesses. The website will provide:</p>
+            <ul>
+                <li>Curated learning roadmaps and tutorials in web development, UI/UX design, and emerging technologies.</li>
+                <li>Information on upcoming tech workshops, bootcamps, and community hackathons.</li>
+                <li>A showcase of student and community tech projects.</li>
+                <li>An interactive membership/program registration form and consultation request portal.</li>
+            </ul>
+        </section>
+
+        <!-- 3. Scenarios -->
+        <section class="plan-card">
+            <h2>3. Scenarios</h2>
+            <p>Target audience questions that will guide the site's content and navigation:</p>
+            <ul class="scenario-list">
+                <li><strong>Scenario 1 (Beginner Learner):</strong> "I am new to coding and want to become a front-end web developer. What beginner courses or learning tracks does Adnegs Tech Hub offer, and how do I register?"</li>
+                <li><strong>Scenario 2 (Tech Enthusiast / Student):</strong> "When is the next local tech meetup or coding workshop happening, and what tools do I need to bring?"</li>
+                <li><strong>Scenario 3 (Small Business Owner):</strong> "Does Adnegs Tech Hub offer digital transformation consulting or connect businesses with vetted junior developers for web projects?"</li>
+            </ul>
+        </section>
+
+        <section class="plan-card">
+            <h2>4. Color Schema</h2>
+            <p>The color palette is designed to convey modern professionalism, technical clarity, and high contrast for accessibility (WCAG AA/AAA compliant).</p>
+            
+            <div class="color-grid">
+                <div class="color-swatch">
+                    <div class="swatch-box primary-bg"></div>
+                    <h3>Deep Slate Navy</h3>
+                    <p><code>#0F172A</code></p>
+                    <p><strong>Usage:</strong> Header/Footer backgrounds, primary headings, and high-contrast structural anchors.</p>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="swatch-box accent-bg"></div>
+                    <h3>Electric Sky Blue</h3>
+                    <p><code>#0EA5E9</code> (and <code>#0284C7</code> for text links)</p>
+                    <p><strong>Usage:</strong> Call-to-action buttons, borders, highlights, active navigation states, and logo accents.</p>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="swatch-box surface-bg"></div>
+                    <h3>Cool Mist Gray</h3>
+                    <p><code>#F1F5F9</code></p>
+                    <p><strong>Usage:</strong> Main page background to reduce eye strain against crisp white (<code>#FFFFFF</code>) content cards.</p>
+                </div>
+
+                <div class="color-swatch">
+                    <div class="swatch-box text-bg"></div>
+                    <h3>Charcoal Ink</h3>
+                    <p><code>#1E293B</code></p>
+                    <p><strong>Usage:</strong> Primary body copy and list items for clean readability.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="plan-card">
+            <h2>5. Typography</h2>
+            <p>Two complementary Google Fonts have been selected to balance technical personality with clean legibility:</p>
+            
+            <div class="typography-demo">
+                <div class="font-sample">
+                    <h3 class="heading-font-sample">Heading Font: Space Grotesk (Bold / SemiBold)</h3>
+                    <p><strong>Usage:</strong> Site title, section headings (<code>h1</code>, <code>h2</code>, <code>h3</code>), and navigation links. Its geometric proportions give the site a modern, tech-forward identity.</p>
+                </div>
+                <hr>
+                <div class="font-sample">
+                    <h4 class="body-font-sample">Body Font: Inter (Regular / Medium)</h4>
+                    <p><strong>Usage:</strong> Paragraphs, course descriptions, form labels, and footer text. Inter is engineered specifically for high legibility on computer and mobile screens.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="plan-card">
+            <h2>6. Wireframes (Home Page Layout)</h2>
+            <p>Below are the structural layout wireframes for the <strong>Adnegs Tech Hub</strong> home page across mobile and desktop viewports.</p>
+
+            <div class="wireframe-container">
+                <!-- Mobile Wireframe -->
+                <div class="wireframe-wrapper">
+                    <h3>Mobile View (&lt; 768px)</h3>
+                    <div class="wf-device wf-mobile">
+                        <div class="wf-box wf-header">
+                            <span>Logo + Title</span>
+                            <span>[☰ Menu]</span>
+                        </div>
+                        <div class="wf-box wf-hero">
+                            <strong>Hero Banner</strong>
+                            <p>Headline + Tagline + [CTA Button]</p>
+                        </div>
+                        <div class="wf-box wf-section">
+                            <strong>Featured Tracks (1-Column Stack)</strong>
+                            <div class="wf-card">Track 1: Web Dev</div>
+                            <div class="wf-card">Track 2: UI/UX</div>
+                            <div class="wf-card">Track 3: Data & AI</div>
+                        </div>
+                        <div class="wf-box wf-section">
+                            <strong>Upcoming Events</strong>
+                            <div class="wf-card">Event Card 1</div>
+                            <div class="wf-card">Event Card 2</div>
+                        </div>
+                        <div class="wf-box wf-footer">
+                            Footer: Contact, Socials & Copyright
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desktop Wireframe -->
+                <div class="wireframe-wrapper">
+                    <h3>Desktop View (&ge; 768px)</h3>
+                    <div class="wf-device wf-desktop">
+                        <div class="wf-box wf-header">
+                            <span>[Logo] Adnegs Tech Hub</span>
+                            <span>Home | Tracks | Events | Join</span>
+                        </div>
+                        <div class="wf-box wf-hero wf-hero-desktop">
+                            <div class="wf-hero-text">
+                                <strong>Hero Headline & Intro</strong>
+                                <p>Subtext + [Join Hub CTA]</p>
+                            </div>
+                            <div class="wf-hero-img">[Tech Hero Image]</div>
+                        </div>
+                        <div class="wf-box wf-section">
+                            <strong>Core Learning Tracks (3-Column Grid)</strong>
+                            <div class="wf-grid-3">
+                                <div class="wf-card">Web Dev</div>
+                                <div class="wf-card">UI/UX Design</div>
+                                <div class="wf-card">Cloud & AI</div>
+                            </div>
+                        </div>
+                        <div class="wf-box wf-section">
+                            <strong>Upcoming Workshops & Community Spotlight (2-Column Split)</strong>
+                            <div class="wf-grid-2">
+                                <div class="wf-card">Upcoming Workshops List</div>
+                                <div class="wf-card">Featured Member Project</div>
+                            </div>
+                        </div>
+                        <div class="wf-box wf-footer">
+                            Footer: Brand Info | Quick Links | Newsletter Signup
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Adnegs Tech Hub | Website Planning Document | WDD 131</p>
+    </footer>
+</body>
+</html>
