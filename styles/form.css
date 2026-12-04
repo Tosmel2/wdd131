@@ -1,0 +1,202 @@
+:root {
+    --primary-color: #31002f;
+    --secondary-color: #d6cfd6;
+    --background-color: #ffffff;
+    --text-color: #111111;
+    --accent-color: #25205e;
+    --border-color: #aaa;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--text-color);
+    background-color: var(--background-color);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+}
+
+header h1 {
+    font-size: 1.8rem;
+}
+
+main {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+form {
+    background-color: var(--secondary-color);
+    padding: 25px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group > label,
+fieldset legend {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+fieldset {
+    border: none;
+}
+
+fieldset legend {
+    width: 100%;
+}
+
+
+select,
+input[type="date"],
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 13px;
+    font-family: inherit;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    background-color: white;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+select:focus,
+input:focus,
+textarea:focus {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
+}
+
+.rating-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+    text-align: center;
+}
+
+.rating-options label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+
+.rating-options label span {
+    font-size: 1.5rem;
+    color: black;
+}
+
+.rating-options input {
+    width: 25px;
+    height: 25px;
+    margin-top: 8px;
+    accent-color: var(--primary-color);
+    cursor: pointer;
+}
+
+.checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.05rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.checkbox-group input {
+    width: 23px;
+    height: 23px;
+    accent-color: var(--primary-color);
+}
+
+.optional {
+    color: var(--accent-color);
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+
+.submit-button {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.4rem;
+    font-weight: 700;
+    border: 1px solid #777;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #f5f5f5;
+}
+
+.submit-button:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 1rem;
+}
+
+
+input,
+select,
+textarea,
+button {
+    font-family: inherit;
+}
+
+
+@media screen and (min-width: 600px) {
+    header h1 {
+        font-size: 2.5rem;
+    }
+    main {
+        margin: 35px auto;
+    }
+    form {
+        padding: 35px;
+    }
+    .form-group > label,
+    fieldset legend {
+        font-size: 1.3rem;
+    }
+    .rating-options label span {
+        font-size: 1.8rem;
+    }
+    .submit-button {
+        font-size: 1.7rem;
+    }
+
+}
