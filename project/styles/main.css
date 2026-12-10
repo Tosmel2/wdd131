@@ -218,7 +218,7 @@ p {
 }
 
 /* Buttons & Badges */
-.btn {
+.hub-btn {
     display: inline-block;
     font-family: var(--font-heading);
     font-weight: 700;
@@ -230,35 +230,35 @@ p {
     transition: background-color 0.2s ease, transform 0.15s ease;
 }
 
-.btn-primary {
+.hub-btn--primary {
     background-color: var(--accent-blue);
     color: var(--primary-navy);
 }
 
-.btn-primary:hover,
-.btn-primary:focus-visible {
+.hub-btn--primary:hover,
+.hub-btn--primary:focus-visible {
     background-color: #38BDF8;
     text-decoration: none;
 }
 
-.btn-secondary {
+.hub-btn--secondary {
     background-color: var(--card-white);
     color: var(--primary-navy);
     border-color: var(--border-light);
 }
 
-.btn-secondary:hover,
-.btn-secondary:focus-visible {
+.hub-btn--secondary:hover,
+.hub-btn--secondary:focus-visible {
     border-color: var(--accent-blue-dark);
     text-decoration: none;
 }
 
-.btn-sm {
+.hub-btn-sm {
     padding: 0.45rem 0.85rem;
     font-size: 0.85rem;
 }
 
-.badge {
+.hub-tag {
     display: inline-block;
     /* background-color: #E0F2FE; */
     color: var(--accent-blue-dark);
@@ -299,7 +299,7 @@ p {
     gap: 1.5rem;
 }
 
-.card {
+.track-card {
     background-color: var(--card-white);
     border: 1px solid var(--border-light);
     border-radius: 8px;

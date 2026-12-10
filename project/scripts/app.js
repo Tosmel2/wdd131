@@ -145,12 +145,12 @@ function renderTracks(category = "all") {
         .map((track) => {
             const isSaved = savedIds.includes(track.id);
             const buttonLabel = isSaved ? "Saved" : "Save Track";
-            const buttonClass = isSaved ? "btn btn-sm btn-primary" : "btn btn-sm btn-secondary";
+            const buttonClass = isSaved ? "hub-btn hub-btn-sm hub-btn--primary" : "hub-btn hub-btn-sm hub-btn--secondary";
 
             return `
-                <article class="card">
+                <article class="track-card">
                     <div>
-                        <span class="badge">${track.level} • ${track.duration}</span>
+                        <span class="hub-tag">${track.level} • ${track.duration}</span>
                         <h3>${track.title}</h3>
                         <p class="card-meta">${track.schedule}</p>
                         <p>${track.summary}</p>
@@ -164,7 +164,7 @@ function renderTracks(category = "all") {
                         >
                             ${buttonLabel}
                         </button>
-                        <a href="join.html" class="btn btn-sm btn-secondary">Apply</a>
+                        <a href="join.html" class="hub-btn hub-btn-sm hub-btn--secondary">Apply</a>
                     </div>
                 </article>
             `;
