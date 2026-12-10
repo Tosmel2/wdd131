@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Adnegs Tech Hub connects beginner learners, tech enthusiasts, and local businesses with practical coding tracks, workshops, and digital guidance.">
+    <meta name="author" content="Tosin Adewale">
+    <title>Home | Adnegs Tech Hub</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/app.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="nav-container">
+            <a href="index.html" class="brand-link">
+                <svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                    <rect width="40" height="40" rx="8" fill="#0EA5E9" />
+                    <path d="M12 28L20 12L28 28H23.5L20 20.5L16.5 28H12Z" fill="#0F172A" />
+                    <circle cx="20" cy="26" r="2" fill="#F8FAFC" />
+                </svg>
+                <span>Adnegs Tech Hub</span>
+            </a>
+
+            <button
+                type="button"
+                id="menu-toggle"
+                class="menu-toggle"
+                aria-expanded="false"
+                aria-controls="primary-nav"
+            >
+                Menu
+            </button>
+
+            <nav aria-label="Primary Navigation">
+                <ul id="primary-nav" class="nav-list">
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="tracks.html">Learning Tracks</a></li>
+                    <li><a href="join.html">Join &amp; Consult</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div>
+                <span class="badge">Community &amp; Skills Hub</span>
+                <h1>Practical Tech Skills &amp; Digital Growth</h1>
+                <p>Adnegs Tech Hub helps beginners build front-end foundations, supports students with hands-on workshops, and guides small businesses toward dependable digital tools.</p>
+                <div class="card-actions">
+                    <a href="tracks.html" class="btn btn-primary">Explore Learning Tracks</a>
+                    <a href="join.html" class="btn btn-secondary">Request Consultation</a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <img
+                    src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='440' height='250' viewBox='0 0 440 250'%3E%3Crect width='440' height='250' rx='8' fill='%230F172A'/%3E%3Crect x='24' y='24' width='392' height='32' rx='6' fill='%231E293B'/%3E%3Ccircle cx='44' cy='40' r='6' fill='%230EA5E9'/%3E%3Ccircle cx='64' cy='40' r='6' fill='%2338BDF8'/%3E%3Ccircle cx='84' cy='40' r='6' fill='%2394A3B8'/%3E%3Crect x='24' y='74' width='180' height='150' rx='6' fill='%231E293B'/%3E%3Crect x='220' y='74' width='196' height='70' rx='6' fill='%230284C7'/%3E%3Crect x='220' y='154' width='196' height='70' rx='6' fill='%231E293B'/%3E%3Ctext x='40' y='110' fill='%23F8FAFC' font-family='sans-serif' font-size='14' font-weight='bold'%3EHTML + CSS + JS%3C/text%3E%3Ctext x='40' y='136' fill='%23CBD5E1' font-family='sans-serif' font-size='12'%3EResponsive Layouts%3C/text%3E%3Ctext x='40' y='162' fill='%237DD3FC' font-family='sans-serif' font-size='12'%3EAccessible UI%3C/text%3E%3Ctext x='236' y='108' fill='%23FFFFFF' font-family='sans-serif' font-size='14' font-weight='bold'%3EWeekly Workshops%3C/text%3E%3Ctext x='236' y='130' fill='%23E0F2FE' font-family='sans-serif' font-size='12'%3EGuided Code Labs%3C/text%3E%3Ctext x='236' y='188' fill='%23F8FAFC' font-family='sans-serif' font-size='13' font-weight='bold'%3EBusiness Digital Audits%3C/text%3E%3Ctext x='236' y='208' fill='%23CBD5E1' font-family='sans-serif' font-size='12'%3EPractical Web Presence%3C/text%3E%3C/svg%3E"
+                    alt="Diagram showing Adnegs Tech Hub core pillars: responsive web development, weekly workshops, and business digital audits"
+                    width="440"
+                    height="250"
+                    loading="lazy"
+                >
+                <p class="hero-caption">Structured pathways from first lines of code to real-world projects.</p>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <div class="section-header">
+                <h2>Answers for Our Community</h2>
+                <a href="join.html">Get started today</a>
+            </div>
+
+            <div class="grid-3">
+                <article class="card">
+                    <div>
+                        <span class="badge">Beginner Learners</span>
+                        <h3>Where should I start in web development?</h3>
+                        <p>Start with structured front-end fundamentals: semantic HTML, responsive CSS, and core JavaScript. Our Front-End Web Development track walks you step by step with weekly practice tasks.</p>
+                    </div>
+                    <div class="card-actions">
+                        <a href="tracks.html" class="btn btn-sm btn-secondary">View Tracks</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div>
+                        <span class="badge">Students &amp; Enthusiasts</span>
+                        <h3>How do workshops and coding labs work?</h3>
+                        <p>Sessions run on weekday evenings and weekends with clear prerequisites listed before each class. Bring a laptop, your code editor, and questions from your current build.</p>
+                    </div>
+                    <div class="card-actions">
+                        <a href="tracks.html" class="btn btn-sm btn-secondary">See Schedule</a>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div>
+                        <span class="badge">Small Businesses</span>
+                        <h3>Can you help modernize our web presence?</h3>
+                        <p>Yes. We help small businesses review usability, plan clear site structure, and connect with vetted emerging developers for reliable front-end buildouts.</p>
+                    </div>
+                    <div class="card-actions">
+                        <a href="join.html" class="btn btn-sm btn-secondary">Book Consultation</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <div class="section-header">
+                <h2>Why Adnegs Tech Hub</h2>
+            </div>
+
+            <div class="grid-2">
+                <article class="card">
+                    <div>
+                        <h3>Clear, Accessible Design Standards</h3>
+                        <p>Every learning guide and project template prioritizes readable typography, strong color contrast, keyboard navigation, and mobile-first responsiveness.</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div>
+                        <h3>Portfolio-Ready Practice</h3>
+                        <p>Instead of passive theory alone, learners build practical layouts, interactive DOM tools, and client-ready landing pages they can showcase.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>&copy; <span id="currentyear"></span> Adnegs Tech Hub. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="tracks.html">Learning Tracks</a>
+                <a href="join.html">Join &amp; Consult</a>
+                <a href="references.html">References</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

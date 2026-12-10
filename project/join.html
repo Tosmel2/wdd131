@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Join Adnegs Tech Hub as a learner or member, or request a digital consultation for your small business.">
+    <meta name="author" content="Adnegs Tech Hub">
+    <title>Join &amp; Consult | Adnegs Tech Hub</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/app.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="nav-container">
+            <a href="index.html" class="brand-link">
+                <svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                    <rect width="40" height="40" rx="8" fill="#0EA5E9" />
+                    <path d="M12 28L20 12L28 28H23.5L20 20.5L16.5 28H12Z" fill="#0F172A" />
+                    <circle cx="20" cy="26" r="2" fill="#F8FAFC" />
+                </svg>
+                <span>Adnegs Tech Hub</span>
+            </a>
+
+            <button
+                type="button"
+                id="menu-toggle"
+                class="menu-toggle"
+                aria-expanded="false"
+                aria-controls="primary-nav"
+            >
+                Menu
+            </button>
+
+            <nav aria-label="Primary Navigation">
+                <ul id="primary-nav" class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="tracks.html">Learning Tracks</a></li>
+                    <li><a href="join.html" aria-current="page">Join &amp; Consult</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section-block">
+            <div class="section-header">
+                <div>
+                    <h1>Join the Hub or Request a Consultation</h1>
+                    <p id="saved-applications-count" class="card-meta">Stored local applications: 0</p>
+                </div>
+            </div>
+
+            <div class="grid-2">
+                <div class="form-card">
+                    <h2>Registration &amp; Inquiry Form</h2>
+                    <form id="membership-form" novalidate>
+                        <div class="form-group">
+                            <label for="full-name">Full Name *</label>
+                            <input type="text" id="full-name" name="fullName" required placeholder="Enter your full name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required placeholder="you@example.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="role">I am joining as a *</label>
+                            <select id="role" name="role" required>
+                                <option value="">Select a role</option>
+                                <option value="Beginner Learner">Beginner Learner</option>
+                                <option value="Student / Developer">Student / Developer</option>
+                                <option value="Small Business Owner">Small Business Owner</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="track-choice">Primary Track or Service *</label>
+                            <select id="track-choice" name="trackChoice" required>
+                                <option value="">Select an option</option>
+                                <option value="Front-End Web Development">Front-End Web Development</option>
+                                <option value="UI/UX & Product Wireframing">UI/UX &amp; Product Wireframing</option>
+                                <option value="Modern JavaScript & APIs">Modern JavaScript &amp; APIs</option>
+                                <option value="Cloud Basics & AI Workflows">Cloud Basics &amp; AI Workflows</option>
+                                <option value="Small Business Digital Launchpad">Small Business Digital Launchpad</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="goals">Learning Goals or Project Notes</label>
+                            <textarea id="goals" name="goals" rows="4" placeholder="Tell us what you want to build or learn..."></textarea>
+                        </div>
+
+                        <div class="form-group checkbox-row">
+                            <input type="checkbox" id="agree-terms" name="agreeTerms" required>
+                            <label for="agree-terms">I agree to participate respectfully and follow Adnegs Tech Hub community guidelines. *</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Submit Application</button>
+                    </form>
+
+                    <div id="form-feedback" aria-live="polite"></div>
+                </div>
+
+                <aside class="card">
+                    <div>
+                        <span class="badge">What Happens Next</span>
+                        <h3>Program &amp; Consultation Flow</h3>
+                        <p>Once you submit your details, your request is logged locally in this browser session and aligned with the right cohort or advisory track.</p>
+                        <p><strong>Cohort Cadence:</strong> New learning cohorts open at the start of each month with evening and weekend options.</p>
+                        <p><strong>Business Consultations:</strong> Include your current website URL or business objective in the notes field so we can prepare a focused checklist.</p>
+                    </div>
+                    <div class="card-actions">
+                        <a href="tracks.html" class="btn btn-sm btn-secondary">Review Available Tracks</a>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>&copy; <span id="currentyear"></span> Adnegs Tech Hub. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="tracks.html">Learning Tracks</a>
+                <a href="join.html">Join &amp; Consult</a>
+                <a href="references.html">References</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
