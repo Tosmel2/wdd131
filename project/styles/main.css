@@ -287,13 +287,13 @@ p {
     border-bottom: 2px solid var(--border-light);
 }
 
-.grid-3 {
+.tracks-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 1.25rem;
 }
 
-.grid-2 {
+.pillars-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 1.5rem;
@@ -476,7 +476,7 @@ textarea:focus {
         grid-template-columns: 1fr;
     }
 
-    .grid-3 {
+    .tracks-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
@@ -502,8 +502,8 @@ textarea:focus {
         padding: 0.65rem 0.85rem;
     }
 
-    .grid-3,
-    .grid-2 {
+    .tracks-grid,
+    .pillars-grid {
         grid-template-columns: 1fr;
     }
 }
