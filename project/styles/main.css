@@ -202,6 +202,14 @@ p {
     text-align: center;
 }
 
+.hero-visual img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+
 .hero-caption {
     color: #CBD5E1;
     font-size: 0.85rem;
@@ -252,13 +260,14 @@ p {
 
 .badge {
     display: inline-block;
-    background-color: #E0F2FE;
+    /* background-color: #E0F2FE; */
     color: var(--accent-blue-dark);
     font-family: var(--font-heading);
     font-size: 0.78rem;
     font-weight: 700;
     padding: 0.2rem 0.6rem;
-    border-radius: 999px;
+    border-bottom: 2px solid var(--accent-blue-dark);
+    /* border-radius: 999px; */
     margin-bottom: 0.5rem;
 }
 
